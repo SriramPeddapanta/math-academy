@@ -1,0 +1,6 @@
+{
+  "name": "Math Academy",
+  "description": "An interactive, playful math learning platform for kids to master addition, subtraction, multiplication, and division through structured lessons, creative quizzes, interactive mini-games, and a gamified badge reward shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

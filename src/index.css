@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Anton", sans-serif;
+
+  /* Custom theme and brand color tokens mapped to CSS custom properties */
+  --color-primary-light: var(--theme-primary-light);
+  --color-primary: var(--theme-primary);
+  --color-primary-hover: var(--theme-primary-hover);
+  --color-primary-dark: var(--theme-primary-dark);
+  
+  --color-theme-bg: var(--theme-bg);
+  --color-theme-card: var(--theme-card);
+  --color-theme-border: var(--theme-border);
+  --color-theme-border-strong: var(--theme-border-strong);
+  --color-theme-text: var(--theme-text);
+  --color-theme-text-muted: var(--theme-text-muted);
+
+  /* Remap standard default colors to our active custom theme variables */
+  --color-slate-50: var(--theme-bg);
+  --color-slate-100: var(--theme-primary-light);
+  --color-slate-150: var(--theme-border);
+  --color-slate-200: var(--theme-border);
+  --color-slate-250: var(--theme-border-strong);
+  --color-slate-300: var(--theme-border-strong);
+  --color-slate-400: var(--theme-text-muted);
+
+  --color-indigo-50: var(--theme-primary-light);
+  --color-indigo-100: var(--theme-primary-light);
+  --color-indigo-150: var(--theme-border);
+  --color-indigo-200: var(--theme-border);
+  --color-indigo-250: var(--theme-border-strong);
+  --color-indigo-300: var(--theme-border-strong);
+  --color-indigo-400: var(--theme-primary);
+  --color-indigo-500: var(--theme-primary);
+  --color-indigo-600: var(--theme-primary);
+  --color-indigo-700: var(--theme-primary-hover);
+  --color-indigo-850: var(--theme-primary-dark);
+  --color-indigo-900: var(--theme-text-muted);
+  --color-indigo-950: var(--theme-text);
+}
+
+:root {
+  /* Default: Indigo Academy Theme colors */
+  --theme-bg: #f8fafc;
+  --theme-card: #ffffff;
+  --theme-border: #e2e8f0;
+  --theme-border-strong: #cbd5e1;
+  --theme-text: #0f172a;
+  --theme-text-muted: #64748b;
+  
+  --theme-primary-light: #eef2ff;
+  --theme-primary: #4f46e5;
+  --theme-primary-hover: #4338ca;
+  --theme-primary-dark: #1e1b4b;
+}
+
+/* Explicit theme class/selector names injected at root level */
+.theme-indigo {
+  --theme-bg: #f8fafc;
+  --theme-card: #ffffff;
+  --theme-border: #e2e8f0;
+  --theme-border-strong: #cbd5e1;
+  --theme-text: #0f172a;
+  --theme-text-muted: #64748b;
+  
+  --theme-primary-light: #eef2ff;
+  --theme-primary: #4f46e5;
+  --theme-primary-hover: #4338ca;
+  --theme-primary-dark: #1e1b4b;
+}
+
+.theme-emerald {
+  --theme-bg: #f0fdf4; /* Soft energetic green-50 bg */
+  --theme-card: #ffffff;
+  --theme-border: #bbf7d0; /* green-200 */
+  --theme-border-strong: #86efac; /* green-300 */
+  --theme-text: #064e3b; /* emerald-950 text */
+  --theme-text-muted: #15803d; /* emerald-750 description */
+  
+  --theme-primary-light: #ecfdf5; /* emerald-50 */
+  --theme-primary: #10b981; /* emerald-500 */
+  --theme-primary-hover: #059669; /* emerald-600 */
+  --theme-primary-dark: #022c22; /* emerald-950 */
+}
+
+.theme-lavender {
+  --theme-bg: #faf5ff; /* Soft sweet purple-50 bg */
+  --theme-card: #ffffff;
+  --theme-border: #e9d5ff; /* purple-200 */
+  --theme-border-strong: #d8b4fe; /* purple-300 */
+  --theme-text: #3b0764; /* purple-950 text */
+  --theme-text-muted: #7e22ce; /* purple-750 description */
+  
+  --theme-primary-light: #f3e8ff; /* purple-100 */
+  --theme-primary: #8b5cf6; /* violet-500 */
+  --theme-primary-hover: #7c3aed; /* violet-600 */
+  --theme-primary-dark: #2e1065; /* deep purple */
+}
+
+.theme-sunset {
+  --theme-bg: #fffbf0; /* Soft sunset yellow amber-50 bg */
+  --theme-card: #ffffff;
+  --theme-border: #fed7aa; /* orange-200 */
+  --theme-border-strong: #fdba74; /* orange-300 */
+  --theme-text: #7c2d12; /* orange-950 text */
+  --theme-text-muted: #ea580c; /* orange-600 */
+  
+  --theme-primary-light: #fff7ed; /* orange-50 */
+  --theme-primary: #f97316; /* orange-500 */
+  --theme-primary-hover: #ea580c; /* orange-600 */
+  --theme-primary-dark: #431407; /* dry brick red */
+}
+
+.theme-cosmic {
+  --theme-bg: #030712; /* Ultra-cool dark spatial space */
+  --theme-card: #0b0f19; /* Dark slate gray-900 panels */
+  --theme-border: #1e293b; /* Slate-800 borders */
+  --theme-border-strong: #334155; /* Slate-700 borders */
+  --theme-text: #f8fafc; /* Premium light grey-100 text */
+  --theme-text-muted: #94a3b8; /* Slate-400 subtexts */
+  
+  --theme-primary-light: #0f172a; /* Deep twilight slate-900 */
+  --theme-primary: #06b6d4; /* Fluorescent neon cyan */
+  --theme-primary-hover: #0891b2; /* cyan-600 hover */
+  --theme-primary-dark: #ffffff; /* pure white text and accents */
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--theme-bg) !important;
+  color: var(--theme-text);
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* 
+  Enforce static utility style mapping selectors with !important to guarantee
+  the active theme cascades nicely on all hardcoded panels, text, and inputs.
+*/
+.bg-white {
+  background-color: var(--theme-card) !important;
+}
+
+.bg-slate-50 {
+  background-color: var(--theme-bg) !important;
+}
+
+.border-slate-200 {
+  border-color: var(--theme-border) !important;
+}
+
+.border-slate-300 {
+  border-color: var(--theme-border-strong) !important;
+}
+
+.text-indigo-950, .text-indigo-900 {
+  color: var(--theme-text) !important;
+}
+
+.text-slate-700, .text-slate-600, .text-slate-500 {
+  color: var(--theme-text-muted) !important;
+}
+
+.text-indigo-600 {
+  color: var(--theme-primary) !important;
+}
+
+/* Ensure smooth styling animations */
+* {
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
